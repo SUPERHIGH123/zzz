@@ -1,1 +1,1 @@
-v1.5ZS.bin
+v1.7.bin
